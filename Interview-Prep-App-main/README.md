@@ -16,7 +16,7 @@ A smart web application that uses AI to generate interview questions based on us
 
 ## 🔗 Live Demo
 
-👉 [Click here to try the app](https://interview-prep-app-phi.vercel.app/)
+👉 [Click here to try the app](https://interview-prep-app-main.vercel.app/)
 
 
 ## 🛠️ Tech Stack
@@ -30,11 +30,12 @@ A smart web application that uses AI to generate interview questions based on us
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/Amanraj0911/Interview-Prep-App.git
-cd Interview-Prep-App
+git clone https://github.com/saiprasannakumarkemmasaram/Interview-Prep-App.git
+cd Interview-Prep-App/Interview-Prep-App-main
 npm install
 npm run dev
 ```
+
 
 🔑 Environment Variables
 Create a .env.local file and include:
@@ -45,9 +46,5 @@ MONGO_URI=your_mongodb_connection
 JWT_SECRET=your_jwt_secret
 
 ```
-## 👥 Contributors
-
-- [Aman Raj](https://github.com/Amanraj0911)
-- [Anand Raj](https://github.com/anandraj10)
 
 
