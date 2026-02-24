@@ -330,7 +330,7 @@ export function LandingPage() {
                   modal.innerHTML = `
         <div class="relative w-full max-w-4xl aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl">
           <iframe
-            src="https://www.youtube.com/embed/y_IvcxH6bp8?autoplay=1&start=0&controls=1&modestbranding=1&rel=0"
+            src="https://www.youtube.com/embed/62ZJsTqEnw8?autoplay=1&loop=1&playlist=62ZJsTqEnw8&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
             title="Interview Prep AI Demo"
             class="w-full h-full"
             frameborder="0"
@@ -358,7 +358,7 @@ export function LandingPage() {
                 <div className="aspect-video relative">
                   {/* YouTube Video Embed - Clearer with minimal overlay */}
                   <iframe
-                    src="https://www.youtube.com/embed/y_IvcxH6bp8?autoplay=1&loop=1&playlist=y_IvcxH6bp8&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
+                    src="https://www.youtube.com/embed/62ZJsTqEnw8?autoplay=1&loop=1&playlist=62ZJsTqEnw8&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
                     title="Interview Prep AI Demo"
                     className="absolute inset-0 w-full h-full rounded-3xl"
                     frameBorder="0"
